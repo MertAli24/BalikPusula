@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.env
+.venv/
+.ipynb_checkpoints/
+dataset/raw/*
+!dataset/raw/.gitkeep
+dataset/processed/*
+!dataset/processed/.gitkeep
+*.tmp
+*.log
+
+# Local split paths and large review images
+outputs/data_split.csv
+outputs/dataset_samples.png
+outputs/deepecomar_annotations_preview.png
+outputs/overlap_visual_check.png

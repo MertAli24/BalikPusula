@@ -1,0 +1,15 @@
+                    precision    recall  f1-score   support
+
+   Black Sea Sprat       1.00      1.00      1.00         8
+   Gilt Head Bream       1.00      1.00      1.00         8
+    Horse Mackerel       1.00      1.00      1.00         8
+        Red Mullet       1.00      1.00      1.00         8
+     Red Sea Bream       0.89      1.00      0.94         8
+          Sea Bass       0.88      0.88      0.88         8
+            Shrimp       1.00      1.00      1.00        11
+Striped Red Mullet       1.00      0.86      0.92         7
+             Trout       1.00      1.00      1.00         5
+
+          accuracy                           0.97        71
+         macro avg       0.97      0.97      0.97        71
+      weighted avg       0.97      0.97      0.97        71
