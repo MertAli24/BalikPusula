@@ -1,7 +1,15 @@
+# Image classification
 tensorflow==2.22.0
 numpy==2.5.5
 pandas==3.1.2
 matplotlib==3.11.2
 scikit-learn==1.10.0
-opencv-python-headless==5.1.0.95
 Pillow==13.0.0
+
+# Computer vision
+opencv-python==5.1.0.95
+
+# YOLO object detection
+torch==2.16.0
+torchvision==0.29.2
+ultralytics==8.4.250

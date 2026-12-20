@@ -1,0 +1,1197 @@
+{
+  "catalog_name": "BalikPusula Türkiye Balık Türleri Kataloğu",
+  "catalog_version": "0.2-prioritized-expansion",
+  "compiled_date": "2026-12-19",
+  "scope": "Türkiye öncelikli; deniz, acısu, tatlısu ve göçmen balıklar. Bu dosya öncelikli başlangıç kataloğudur; Türkiye balık faunasının eksiksiz listesi değildir.",
+  "purpose": "Tür adlarını ve bilimsel adlarını standartlaştırmak; balıkçılık rehberi, görsel veri toplama ve ilerideki model sınıflarını planlamak.",
+  "important_notes": [
+    "Bu katalog bir avlanma mevzuatı kaynağı değildir. Av yasakları, asgari boylar, miktar limitleri, cezalar ve destek/ödül ödemeleri ayrı bir mevzuat tablosunda, yürürlükteki resmî metinler doğrulanarak tutulmalıdır.",
+    "Türkçe ortak adlar bölgeye göre değişebilir. Model etiketleri mümkün olduğunda bilimsel tür adına bağlanmalıdır.",
+    "Aynı Türkçe ad farklı bilimsel türler için kullanılabilir. Örneğin bazı kaynaklarda Akya adı Lichia amia için kullanılırken DEEPECOMAR veri setinde Seriola dumerilii etiketi vardır. Bunlar aynı tür kabul edilmemelidir.",
+    "Kaynaklarda geçen bilimsel adlar kaynak yazımıyla kaydedilmiştir. Taksonomik eş adlar ve güncel kabul edilen adlar veri setine alınmadan önce ayrıca doğrulanmalıdır.",
+    "Kaynak sayfalarındaki av yasağı ve boy bilgileri bu katalogya kopyalanmamıştır; bunlar bölgeye, balıkçılık türüne ve güncel tebliğe göre ayrıca denetlenmelidir.",
+    "v0.2 sürümüne deniz ve içsu türleri için Bakanlık, TAGEM/SUMAE, TÜBİTAK ve bölgesel çevre durum raporlarından yeni kaynaklı aday kayıtlar eklenmiştir.",
+    "Bu katalogdaki kayıtların tamamı yapay zekâ sınıfı değildir. Model sınıfına alınmadan önce yeterli ve lisansı uygun görüntü, etiket doğruluğu, coğrafi dağılım ve sınıf içi çeşitlilik denetlenmelidir.",
+    "Aynı takson için eski/yeni bilimsel ad veya farklı kaynak yazımları bulunabilir. Taksonomik eşleştirme tamamlanmadan bunlar farklı sınıf olarak eğitime eklenmemelidir.",
+    "Ticari tebliğdeki bilimsel ad listeleri katalog kimliklendirmesi için kaynak olarak kaydedilmiştir; av yasağı, minimum boy, dönem, kota, ceza veya destek bilgileri bu dosyadan türetilmemelidir."
+  ],
+  "sources": [
+    {
+      "source_id": "ibb_marine_fish_guide",
+      "institution": "İstanbul Büyükşehir Belediyesi, Tarımsal Hizmetler Dairesi / Tarım ve Su Ürünleri",
+      "title": "Deniz Balıkları",
+      "url": "https://tarim.ibb.istanbul/tarim-ve-su-urunleri-mudurlugu/deniz-baliklari.html",
+      "use": "Deniz türlerinin Türkçe ve bilimsel adları için başlangıç kaynağı."
+    },
+    {
+      "source_id": "ibb_freshwater_fish_guide",
+      "institution": "İstanbul Büyükşehir Belediyesi, Tarımsal Hizmetler Dairesi / Tarım ve Su Ürünleri",
+      "title": "Tatlı Su Balıkları",
+      "url": "https://tarim.ibb.istanbul/tarim-ve-su-urunleri-mudurlugu/tatli-su-baliklari.html",
+      "use": "İçsu türlerinin Türkçe ve bilimsel adları için başlangıç kaynağı. Sayfadaki mevzuat bilgileri güncellik kontrolü yapılmadan kullanılmamalıdır."
+    },
+    {
+      "source_id": "tagem_aquaculture_policy_2025_2029",
+      "institution": "T.C. Tarım ve Orman Bakanlığı, TAGEM",
+      "title": "Su Ürünleri Sektör Politika Belgesi 2025-2029",
+      "url": "https://www.tarimorman.gov.tr/TAGEM/Belgeler/yayin/Su%20%C3%9Cr%C3%BCnleri%20Sekt%C3%B6r%20Politika%20Belgesi%20%282025-2029%29.pdf",
+      "use": "Türkiye su ürünleri üretiminde ve planlamasında öne çıkan türleri belirlemek için kurumsal çerçeve kaynağı."
+    },
+    {
+      "source_id": "ministry_biodiversity_strategy",
+      "institution": "T.C. Çevre ve Orman Bakanlığı, Doğa Koruma ve Milli Parklar Genel Müdürlüğü",
+      "title": "Ulusal Biyolojik Çeşitlilik Stratejisi ve Eylem Planı",
+      "url": "https://nuhungemisi2.tarimorman.gov.tr/Content/Documents/ubsep-turkce.pdf",
+      "use": "Türkiye içsularındaki yaygın ve dar yayılışlı/endemik balıklar için tarihsel resmî başvuru kaynağı; taksonomi güncel kaynakla tekrar kontrol edilmelidir."
+    },
+    {
+      "source_id": "bsgm_marine_fish_aquaculture_list_2017",
+      "institution": "T.C. Gıda, Tarım ve Hayvancılık Bakanlığı, Balıkçılık ve Su Ürünleri Genel Müdürlüğü",
+      "title": "Ön İzin Verilen, Yetiştiriciliği ve Deneme Üretimi Gerçekleştirilen Deniz Balıkları",
+      "date": "Mayıs 2017",
+      "url": "https://www.tarimorman.gov.tr/BSGM/Lists/Haber/Attachments/79/Yet_Deniz_YASLANO%C4%9ELU.pdf",
+      "use": "Deniz türleri için Türkçe ve bilimsel ad eşleştirmesi. Eski tarihli olduğundan güncel mevzuat veya güncel taksonomi kaynağı olarak kullanılmamalıdır."
+    },
+    {
+      "source_id": "commercial_fisheries_teblig_6_1",
+      "institution": "T.C. Tarım ve Orman Bakanlığı",
+      "title": "Ticari Amaçlı Su Ürünleri Avcılığını Düzenleyen Tebliğ (Tebliğ No: 2024/20) – güncel metin",
+      "url": "https://www.mevzuat.gov.tr/anasayfa/MevzuatFihristDetayIframe?MevzuatNo=40948&MevzuatTertip=5&MevzuatTur=9",
+      "use": "Ticari balıkçılık listelerinde yer alan bazı Türkçe/bilimsel tür adı eşleşmeleri. Bu katalog dosyası tebliğdeki av yasaklarını, boy limitlerini veya cezaları kopyalamaz."
+    },
+    {
+      "source_id": "tubitak_freshwater_checklist_2023",
+      "institution": "TÜBİTAK, Turkish Journal of Zoology",
+      "title": "Freshwater lampreys and fishes of Türkiye; an annotated checklist, 2023",
+      "date": "2023",
+      "doi": "10.55730/1300-0179.3147",
+      "url": "https://journals.tubitak.gov.tr/zoology/vol47/iss6/2/",
+      "use": "Türkiye içsularındaki tür çeşitliliği ve taksonomik güncellemeler için bilimsel referans. Makale 2023 itibarıyla 427 içsu balığı ve taşemen türü bildirir; bu başlangıç kataloğu eksiksiz liste değildir."
+    },
+    {
+      "source_id": "tagem_sumae_species_research",
+      "institution": "T.C. Tarım ve Orman Bakanlığı, Su Ürünleri Merkez Araştırma Enstitüsü (SUMAE)",
+      "title": "Islah ve Genetik – çalışılan balık türleri",
+      "url": "https://arastirma.tarimorman.gov.tr/sumae/Menu/17/Islah-Ve-Genetik",
+      "use": "Türkiye'de çalışılan bazı tatlı su ve deniz balıklarının bilimsel adlarını doğrulamak için kurumsal kaynak."
+    },
+    {
+      "source_id": "bingol_ced_inland_fish_list_2021",
+      "institution": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, Bingöl İl Çevre Durum Raporu",
+      "title": "İç Su Balıkları",
+      "date": "2021",
+      "url": "https://webdosya.csb.gov.tr/db/ced/icerikler/bingol-ilcdr-2021-20230105113824.pdf",
+      "use": "Bingöl ve çevresi için içsu balığı Türkçe/bilimsel ad örnekleri. Bölgesel kayıttır; tüm Türkiye dağılımı veya güncel taksonomi kanıtı olarak tek başına kullanılmamalıdır."
+    },
+    {
+      "source_id": "tagem_freshwater_stocking_2024",
+      "institution": "T.C. Tarım ve Orman Bakanlığı",
+      "title": "Stok takviyesi için yapılan balık üretimi",
+      "date": "2024",
+      "url": "https://www.tarimorman.gov.tr/BSGM/Belgeler/Duyurular/eurofishmagazine/eurofishmagazine-TR2024-2.pdf",
+      "use": "Stok takviyesi programlarında adı geçen bazı tatlı su ve deniz balıklarının bilimsel adları için kaynak. Bu kayıt tek başına doğal dağılım veya avlanma statüsü belirlemez."
+    }
+  ],
+  "species": [
+    {
+      "id": "marine-akya-leerfish",
+      "common_name_tr": "Akya (kaynakta bu adla geçiyor)",
+      "scientific_name": "Lichia amia",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Türkçe ortak ad farklı türler için de kullanılabilir. Seriola dumerilii ile birleştirilmemelidir; bilimsel ad temel alınmalıdır."
+    },
+    {
+      "id": "marine-armoured-searobin",
+      "common_name_tr": "Dikenli öksüz",
+      "scientific_name": "Peristedion cataphractum",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-shore-rockling",
+      "common_name_tr": "Gelincik (deniz)",
+      "scientific_name": "Gaidropsarus mediterraneus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Tatlısu gelinciği veya başka yerel adlarla karışmaması için bilimsel adla tutulmalı."
+    },
+    {
+      "id": "marine-black-scorpionfish",
+      "common_name_tr": "İskorpit",
+      "scientific_name": "Scorpaena porcus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Dikenleri zehir taşıyabildiğinden uygulamada güvenlik uyarısı adayıdır; kesin uyarı içeriği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "marine-annular-seabream",
+      "common_name_tr": "İspari / İsparoz",
+      "scientific_name": "Diplodus annularis",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-horse-mackerel",
+      "common_name_tr": "İstavrit",
+      "scientific_name": "Trachurus trachurus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "existing_classifier_related_class",
+      "legal_status": "not_assessed",
+      "notes": "Mevcut Horse Mackerel sınıfıyla bilimsel ad eşleşmesi doğrulanmalı; veri setindeki etiketin gerçekten aynı türü temsil ettiği kontrol edilmeli."
+    },
+    {
+      "id": "marine-blotched-picarel",
+      "common_name_tr": "İzmarit",
+      "scientific_name": "Spicara maena",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-bogue",
+      "common_name_tr": "Kupes / Kupez",
+      "scientific_name": "Boops boops",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-white-grouper",
+      "common_name_tr": "Lahoz / Lagos",
+      "scientific_name": "Epinephelus aeneus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide",
+        "tagem_aquaculture_policy_2025_2029"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Koruma ve av yasağı açısından ayrıca resmî mevzuat kontrolü gerektirir."
+    },
+    {
+      "id": "marine-cuckoo-wrasse",
+      "common_name_tr": "Ördek lapin",
+      "scientific_name": "Labrus mixtus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-saddled-seabream",
+      "common_name_tr": "Melanur",
+      "scientific_name": "Oblada melanura",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-common-pandora",
+      "common_name_tr": "Mercan (kırma mercan)",
+      "scientific_name": "Pagellus erythrinus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-blue-whiting",
+      "common_name_tr": "Mezgit (mavi mezgit)",
+      "scientific_name": "Merlangius merlangus euxinus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Alt tür adı kaynak yazımıyla kaydedildi; güncel taksonomik kabul ayrıca denetlenmeli."
+    },
+    {
+      "id": "marine-atlantic-bluefin-tuna",
+      "common_name_tr": "Orkinos (mavi yüzgeçli)",
+      "scientific_name": "Thunnus thynnus",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide",
+        "tagem_aquaculture_policy_2025_2029"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "marine-european-plaice",
+      "common_name_tr": "Pisi",
+      "scientific_name": "Pleuronectes platessa",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Türkiye kayıtlarındaki dağılım ve taksonomik kullanım ayrıca doğrulanmalı."
+    },
+    {
+      "id": "marine-greater-weever",
+      "common_name_tr": "Trakonya",
+      "scientific_name": "Trachinus draco",
+      "water_type": "marine",
+      "source_ids": [
+        "ibb_marine_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Dikenleri nedeniyle güvenlik uyarısı adayıdır; uyarı içeriği ayrıca doğrulanmalı."
+    },
+    {
+      "id": "freshwater-common-carp",
+      "common_name_tr": "Sazan (pullu / aynalı formlar)",
+      "scientific_name": "Cyprinus carpio",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide",
+        "ministry_biodiversity_strategy",
+        "tagem_aquaculture_policy_2025_2029"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Pullu ve aynalı sazanı ayrı tür olarak değil, aynı tür içindeki formlar olarak ele almak gerekir."
+    },
+    {
+      "id": "freshwater-barbel",
+      "common_name_tr": "Bıyıklı balık",
+      "scientific_name": "Barbus barbus",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Türkiye'de bıyıklı balık adı farklı Barbus türleri için de kullanılır; yerel ad tek başına tür teşhisi için yeterli değildir."
+    },
+    {
+      "id": "freshwater-mountain-trout",
+      "common_name_tr": "Dağ alabalığı",
+      "scientific_name": "Salmo trutta macrostigma",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Kaynakta kullanılan alt tür adı; güncel taksonomi ayrıca doğrulanmalı. Türkiye'deki alabalık çeşitliliği tek bir sınıfa indirgenmemeli."
+    },
+    {
+      "id": "freshwater-pike",
+      "common_name_tr": "Turna",
+      "scientific_name": "Esox lucius",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "freshwater-wels-catfish",
+      "common_name_tr": "Yayın balığı",
+      "scientific_name": "Silurus glanis",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide",
+        "ministry_biodiversity_strategy",
+        "tagem_aquaculture_policy_2025_2029"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "freshwater-european-eel",
+      "common_name_tr": "Yılan balığı",
+      "scientific_name": "Anguilla anguilla",
+      "water_type": "freshwater_and_migratory",
+      "source_ids": [
+        "ibb_freshwater_fish_guide",
+        "ministry_biodiversity_strategy"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Göçmen yaşam döngüsü nedeniyle yalnızca tek bir su ortamı etiketiyle sınırlandırılmamalı."
+    },
+    {
+      "id": "freshwater-tench",
+      "common_name_tr": "Kadife balığı",
+      "scientific_name": "Tinca tinca",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "freshwater-european-perch",
+      "common_name_tr": "Tatlısu levreği",
+      "scientific_name": "Perca fluviatilis",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed"
+    },
+    {
+      "id": "freshwater-pikeperch",
+      "common_name_tr": "Sudak / Alman levreği",
+      "scientific_name": "Stizostedion lucioperca",
+      "water_type": "freshwater",
+      "source_ids": [
+        "ibb_freshwater_fish_guide"
+      ],
+      "catalog_status": "seed_name_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Kaynak bu eski birleşimi kullanıyor. Güncel kabul gören ad ve eş adlar model etiketi oluşturulmadan önce doğrulanmalı."
+    },
+    {
+      "id": "freshwater-pearl-mullet",
+      "common_name_tr": "İnci kefali",
+      "scientific_name": "Alburnus tarichi",
+      "water_type": "freshwater_lake_endemic",
+      "source_ids": [
+        "ministry_biodiversity_strategy"
+      ],
+      "catalog_status": "historical_official_source_recorded",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "notes": "Kaynakta Chalcaburnus tarichi yazımı da geçiyor; güncel taksonomik adlandırma uzman kaynağından doğrulanmalı."
+    },
+    {
+      "id": "marine-red-mullet-mullus-barbatus",
+      "common_name_tr": "Barbun",
+      "scientific_name": "Mullus barbatus",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Tekir (Mullus surmuletus) ile ayrı türdür; mevcut Red Mullet model sınıfının hangi türe karşılık geldiği kaynak veri üzerinden ayrıca doğrulanmalıdır."
+    },
+    {
+      "id": "marine-striped-red-mullet",
+      "common_name_tr": "Tekir",
+      "scientific_name": "Mullus surmuletus",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Barbun (Mullus barbatus) ile karıştırılmamalıdır; mevcut Red Mullet sınıfı otomatik olarak bu türe eşlenmemelidir."
+    },
+    {
+      "id": "marine-common-sole",
+      "common_name_tr": "Dil balığı",
+      "scientific_name": "Solea solea",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Deniz tabanında yaşayan yassı balık."
+    },
+    {
+      "id": "marine-senegal-sole",
+      "common_name_tr": "Senegal dil balığı",
+      "scientific_name": "Solea senegalensis",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Solea solea ile ayrı tür olarak tutulmalıdır."
+    },
+    {
+      "id": "marine-brown-meagre",
+      "common_name_tr": "Eşkina / Mavruşgil",
+      "scientific_name": "Sciaena umbra",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-meagre",
+      "common_name_tr": "Granyöz / Sarıağız",
+      "scientific_name": "Argyrosomus regius",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "commercial_fisheries_teblig_6_1",
+        "tagem_freshwater_stocking_2024"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-turbot",
+      "common_name_tr": "Kalkan",
+      "scientific_name": "Psetta maxima",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "tagem_freshwater_stocking_2024"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Kaynaklarda Psetta maxima ve Scophthalmus/Scophthalmus maximus yazımları görülebilir; kabul edilen ad taksonomi kaynağıyla doğrulanmadan model etiketi sabitlenmemelidir."
+    },
+    {
+      "id": "marine-blue-spotted-seabream",
+      "common_name_tr": "Mavi benekli mercan",
+      "scientific_name": "Pagrus caeruleostictus",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-red-porgy",
+      "common_name_tr": "Fangri / Kırma mercan",
+      "scientific_name": "Pagrus pagrus",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-redbanded-seabream",
+      "common_name_tr": "Kırmızı bantlı mercan",
+      "scientific_name": "Pagrus auriga",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-flathead-grey-mullet",
+      "common_name_tr": "Has kefal",
+      "scientific_name": "Mugil cephalus",
+      "water_type": "marine_and_brackish",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-sand-steenbras",
+      "common_name_tr": "Mırmır",
+      "scientific_name": "Lithognathus mormyrus",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-shi-drum",
+      "common_name_tr": "Minekop / Kötek",
+      "scientific_name": "Umbrina cirrosa",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-european-flounder",
+      "common_name_tr": "Pisi balığı",
+      "scientific_name": "Platichthys flesus",
+      "water_type": "marine_and_brackish",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Başlangıç kataloğundaki Pleuronectes platessa eşleşmesiyle karıştırılmamalı; Pisi adı farklı yassı balıklar için kullanılabildiğinden kaynak/örnek görüntü kontrolü gerekir."
+    },
+    {
+      "id": "marine-sargo-white-seabream",
+      "common_name_tr": "Sargoz",
+      "scientific_name": "Diplodus sargus",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-greater-amberjack",
+      "common_name_tr": "Sarıkuyruk / Akya (yerel ad kullanımı değişebilir)",
+      "scientific_name": "Seriola dumerili",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017",
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "DEEPECOMAR etiketinde Seriola dumerilii yazımı kullanılıyor. İki yazım aynı veri etiketi kabul edilmeden önce taksonomik ve veri seti metadata kontrolü yapılmalıdır; Lichia amia ile birleştirilmemelidir."
+    },
+    {
+      "id": "marine-common-dentex",
+      "common_name_tr": "Sinagrit",
+      "scientific_name": "Dentex dentex",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-sharpsnout-seabream",
+      "common_name_tr": "Sivriburun karagöz",
+      "scientific_name": "Diplodus puntazzo",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-pink-dentex",
+      "common_name_tr": "Trança",
+      "scientific_name": "Dentex gibbosus",
+      "water_type": "marine",
+      "source_ids": [
+        "bsgm_marine_fish_aquaculture_list_2017"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-common-seabass",
+      "common_name_tr": "Levrek",
+      "scientific_name": "Dicentrarchus labrax",
+      "water_type": "marine_and_brackish",
+      "source_ids": [
+        "tagem_sumae_species_research",
+        "tagem_freshwater_stocking_2024",
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-bluefish",
+      "common_name_tr": "Lüfer",
+      "scientific_name": "Pomatomus saltatrix",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Boy/av dönemi/av aracı bilgileri bu katalogdan değil, güncel mevzuat tablosundan yönetilmelidir."
+    },
+    {
+      "id": "marine-bonito",
+      "common_name_tr": "Palamut",
+      "scientific_name": "Sarda sarda",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-european-anchovy",
+      "common_name_tr": "Hamsi",
+      "scientific_name": "Engraulis encrasicolus",
+      "water_type": "marine",
+      "source_ids": [
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Bu kayıt, Türkiye denizlerinde bilinen tür adlandırması için araştırma enstitüsü kaynağına dayanır."
+    },
+    {
+      "id": "marine-european-sardine",
+      "common_name_tr": "Sardalya",
+      "scientific_name": "Sardina pilchardus",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-atlantic-mackerel",
+      "common_name_tr": "Uskumru",
+      "scientific_name": "Scomber scombrus",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-chub-mackerel",
+      "common_name_tr": "Kolyoz",
+      "scientific_name": "Scomber colias",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-swordfish",
+      "common_name_tr": "Kılıç balığı",
+      "scientific_name": "Xiphias gladius",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-lucerna-gurnard",
+      "common_name_tr": "Kırlangıç",
+      "scientific_name": "Chelidonichthys lucerna",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "marine-common-two-banded-seabream",
+      "common_name_tr": "Karagöz",
+      "scientific_name": "Diplodus vulgaris",
+      "water_type": "marine",
+      "source_ids": [
+        "commercial_fisheries_teblig_6_1"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "deepecomar_label_exists",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-rainbow-trout",
+      "common_name_tr": "Gökkuşağı alabalığı",
+      "scientific_name": "Oncorhynchus mykiss",
+      "water_type": "freshwater",
+      "source_ids": [
+        "tagem_sumae_species_research",
+        "tagem_freshwater_stocking_2024"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-brown-trout",
+      "common_name_tr": "Kahverengi alabalık",
+      "scientific_name": "Salmo trutta",
+      "water_type": "freshwater",
+      "source_ids": [
+        "tagem_sumae_species_research",
+        "tagem_freshwater_stocking_2024"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Mevcut genel Trout sınıfı bu türü tek başına kanıtlamaz; orijinal veri seti taksonomisi kontrol edilmelidir."
+    },
+    {
+      "id": "freshwater-black-sea-trout",
+      "common_name_tr": "Karadeniz alası",
+      "scientific_name": "Salmo trutta labrax",
+      "water_type": "freshwater_and_migratory",
+      "source_ids": [
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Kaynakta alt tür olarak verilmiştir; güncel taksonomik statüsü ayrıca denetlenmelidir."
+    },
+    {
+      "id": "freshwater-abalik-trout",
+      "common_name_tr": "Abant alabalığı",
+      "scientific_name": "Salmo abanticus",
+      "water_type": "freshwater",
+      "source_ids": [
+        "tagem_freshwater_stocking_2024"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Endemik/koruma durumu ve güncel taksonomik kabul ayrıca uzman kaynağından doğrulanmalıdır."
+    },
+    {
+      "id": "freshwater-shah",
+      "common_name_tr": "Şah / Çoruh kaskalığı",
+      "scientific_name": "Capoeta umbla",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021",
+        "tagem_freshwater_stocking_2024"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Bölgesel ad ve dağılım değişebilir; katalog kaydı tür teşhisini tek başına belirlemez."
+    },
+    {
+      "id": "freshwater-berat",
+      "common_name_tr": "Berat",
+      "scientific_name": "Capoeta trutta",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-gibel-carp",
+      "common_name_tr": "Gibel sazanı",
+      "scientific_name": "Carassius gibelio",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Yerli/yabancı tür durumu ve istilacılık bilgisi ayrıca güncel bölgesel kaynaktan doğrulanmalıdır."
+    },
+    {
+      "id": "freshwater-himri",
+      "common_name_tr": "Himri",
+      "scientific_name": "Carasobarbus luteus",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-kupeli",
+      "common_name_tr": "Küpeli",
+      "scientific_name": "Luciobarbus mystaceus",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-musul-minnow",
+      "common_name_tr": "Musul incibalığı",
+      "scientific_name": "Alburnus mossulensis",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-redfin",
+      "common_name_tr": "Kızılkanat",
+      "scientific_name": "Acanthobrama marmid",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-leopard-barbel",
+      "common_name_tr": "Benekli bıyıklıbalık",
+      "scientific_name": "Barbus lacerta",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-tauric-barbel",
+      "common_name_tr": "Bıyıklı balık (Barbus tauricus)",
+      "scientific_name": "Barbus tauricus",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Bıyıklı balık ortak adı birden fazla tür için kullanılabilir; bilimsel ad gereklidir."
+    },
+    {
+      "id": "freshwater-chalcoides-bleak",
+      "common_name_tr": "Tatlısu kolyoz balığı",
+      "scientific_name": "Alburnus chalcoides",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-spined-loach",
+      "common_name_tr": "Taş yiyen balık",
+      "scientific_name": "Cobitis taenia",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Yerel dağılım ve güncel tür kompleksi statüsü ayrıca kontrol edilmelidir."
+    },
+    {
+      "id": "freshwater-alburnoides",
+      "common_name_tr": "Noktalı inci balığı",
+      "scientific_name": "Alburnoides bipunctatus",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-vimba",
+      "common_name_tr": "Eğrez",
+      "scientific_name": "Vimba vimba",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling"
+    },
+    {
+      "id": "freshwater-pikeperch-updated-name",
+      "common_name_tr": "Sudak",
+      "scientific_name": "Sander lucioperca",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Başlangıç kataloğunda Stizostedion lucioperca adıyla bir kayıt vardır. Bu kayıt güncel taksonomik ad ve eski eş adın eşleştirilmesi için tutulmuştur; iki ayrı tür değildir."
+    },
+    {
+      "id": "freshwater-mosquitofish",
+      "common_name_tr": "Sivrisinek balığı",
+      "scientific_name": "Gambusia holbrooki",
+      "water_type": "freshwater",
+      "source_ids": [
+        "bingol_ced_inland_fish_list_2021"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Yabancı/istilacı tür statüsü yerel ve güncel kaynakla ayrıca doğrulanmalıdır."
+    },
+    {
+      "id": "freshwater-russian-sturgeon",
+      "common_name_tr": "Rus mersin balığı",
+      "scientific_name": "Acipenser gueldenstaedtii",
+      "water_type": "freshwater_and_anadromous",
+      "source_ids": [
+        "tagem_freshwater_stocking_2024",
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Mersin balıkları koruma açısından hassastır; avlanma statüsü ayrıca resmî mevzuattan doğrulanmalıdır."
+    },
+    {
+      "id": "freshwater-stellate-sturgeon",
+      "common_name_tr": "Yıldızlı mersin balığı",
+      "scientific_name": "Acipenser stellatus",
+      "water_type": "freshwater_and_anadromous",
+      "source_ids": [
+        "tagem_freshwater_stocking_2024",
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Mersin balıkları koruma açısından hassastır; avlanma statüsü ayrıca resmî mevzuattan doğrulanmalıdır."
+    },
+    {
+      "id": "freshwater-beluga-sturgeon",
+      "common_name_tr": "Mersin morinası",
+      "scientific_name": "Huso huso",
+      "water_type": "freshwater_and_anadromous",
+      "source_ids": [
+        "tagem_sumae_species_research"
+      ],
+      "catalog_status": "source_name_recorded_candidate",
+      "image_data_status": "not_audited",
+      "legal_status": "not_assessed",
+      "taxonomic_review_status": "verify_against_current_taxonomic_backbone_before_model_labeling",
+      "notes": "Mersin balıkları koruma açısından hassastır; avlanma statüsü ayrıca resmî mevzuattan doğrulanmalıdır."
+    }
+  ],
+  "existing_model_mapping_review": [
+    {
+      "model_label": "Gilt Head Bream",
+      "candidate_scientific_name": "Sparus aurata",
+      "status": "strong_match_to_verify_against_original_dataset"
+    },
+    {
+      "model_label": "Horse Mackerel",
+      "candidate_scientific_name": "Trachurus trachurus",
+      "status": "strong_match_to_verify_against_original_dataset"
+    },
+    {
+      "model_label": "Red Mullet",
+      "candidate_scientific_name": null,
+      "status": "ambiguous_common_name; determine whether source images are Mullus barbatus, Mullus surmuletus or mixed"
+    },
+    {
+      "model_label": "Trout",
+      "candidate_scientific_name": null,
+      "status": "too_broad_for_a_species-level_label; inspect original source dataset taxonomy"
+    },
+    {
+      "model_label": "Sea Bass",
+      "candidate_scientific_name": "Dicentrarchus labrax",
+      "status": "candidate_mapping; verify original dataset metadata"
+    },
+    {
+      "model_label": "Akya (DEEPECOMAR Seriola dumerilii)",
+      "candidate_scientific_name": "Seriola dumerilii",
+      "status": "keep_distinct_from_Lichia_amia_even_if_local_common_names_overlap"
+    },
+    {
+      "model_label": "Red Mullet",
+      "candidate_scientific_names": [
+        "Mullus barbatus",
+        "Mullus surmuletus"
+      ],
+      "status": "ambiguous_common_name; do_not_map_until_original_dataset_images_and_metadata_are_checked"
+    },
+    {
+      "model_label": "Pomatous salator (DEEPECOMAR)",
+      "candidate_scientific_name": "Pomatomus saltatrix",
+      "status": "probable_spelling_or_label_issue; verify original dataset documentation before mapping"
+    },
+    {
+      "model_label": "Trout",
+      "candidate_scientific_names": [
+        "Salmo trutta",
+        "Oncorhynchus mykiss",
+        "other Salmo taxa"
+      ],
+      "status": "generic_label; cannot be mapped to a species without original dataset metadata"
+    }
+  ],
+  "next_steps": [
+    "Kaynak yazımlarını güncel taksonomi omurgasıyla (tercihen WoRMS/Eschmeyer FishBase Catalogue ve TÜBİTAK 2023 içsu kontrol listesi) tekilleştir.",
+    "Türleri deniz, acısu, tatlısu ve göçmen kategorilerinde tut; bölgesel dağılımı ayrı alan olarak kaynaklandır.",
+    "Her tür için görsel veri varlığını, lisansını, kaynak fotoğraf sayısını, benzersiz örnek sayısını ve sınıf dengesini ayrı denetle.",
+    "Önce veri kapsamı ve fotoğraf kalitesi uygun türlerden model sınıfları seç; yalnızca katalogda bulunmak model sınıfı olmak anlamına gelmez.",
+    "Mevzuat, koruma, ödül/destek ve yaptırım bilgilerini ayrı, yürürlük tarihi ve resmî madde/ek referansı bulunan tabloda yönet."
+  ],
+  "expansion_summary": {
+    "previous_species_count": 26,
+    "new_records_added": 51,
+    "total_species_records": 77,
+    "note": "Kayıt sayısı taksonomik olarak tamamen doğrulanmış ve görsel veriyle desteklenmiş model sınıfı sayısı değildir."
+  }
+}

@@ -1,0 +1,100 @@
+source,class_id,class_label_original,base_label_candidate,object_count,other_dataset_match,match_type,catalog_match,taxonomy_note,recommendation
+OBSEA,0,Aetomylaeus bovinus,Aetomylaeus bovinus,535,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,1,Apogon imberbis,Apogon imberbis,14,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,2,Apogon imberbis (night),Apogon imberbis,7,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,3,Apogon sp.,Apogon sp.,2,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; tür sınıfıyla birleştirme.
+OBSEA,4,Asteroidea,Asteroidea,1,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,5,Balistes capriscus,Balistes capriscus,14,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,6,Chromis chromis,Chromis chromis,10483,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,7,Chromis chromis (alev.),Chromis chromis,5,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,8,Chromis chromis (back),Chromis chromis,7279,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,9,Chrysaora hysoscella,Chrysaora hysoscella,9,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,10,Coris julis,Coris julis,4649,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,11,Coris julis (back),Coris julis,143,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,12,Coris julis (m),Coris julis,1,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,13,Cranc,Cranc,43,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,14,Dactylopterus volitans,Dactylopterus volitans,108,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,15,Delphinus (dead),Delphinus (dead),213,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,16,Dentex dentex,Dentex dentex,1727,yes,shared_taxon_candidate,yes:marine-common-dentex,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,17,Dentex dentex (back),Dentex dentex,85,yes,shared_taxon_candidate,yes:marine-common-dentex,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,18,Dentex dentex (night),Dentex dentex,22,yes,shared_taxon_candidate,yes:marine-common-dentex,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,19,Diplodus annularis,Diplodus annularis,3,yes,shared_taxon_candidate,yes:marine-annular-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,20,Diplodus cervinus,Diplodus cervinus,1308,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,21,Diplodus cervinus (alev.),Diplodus cervinus,1,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,22,Diplodus cervinus (back),Diplodus cervinus,5,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,23,Diplodus cervinus (night),Diplodus cervinus,2,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,24,Diplodus puntazzo,Diplodus puntazzo,273,yes,shared_taxon_candidate,yes:marine-sharpsnout-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,25,Diplodus puntazzo (night),Diplodus puntazzo,1,yes,shared_taxon_candidate,yes:marine-sharpsnout-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,26,Diplodus sargus,Diplodus sargus,2744,yes,shared_taxon_candidate,yes:marine-sargo-white-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,27,Diplodus sargus (back),Diplodus sargus,84,yes,shared_taxon_candidate,yes:marine-sargo-white-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,28,Diplodus sargus (night),Diplodus sargus,42,yes,shared_taxon_candidate,yes:marine-sargo-white-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,29,Diplodus vulgaris,Diplodus vulgaris,405,yes,shared_taxon_candidate,yes:marine-common-two-banded-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,30,Diplodus vulgaris (night),Diplodus vulgaris,6,yes,shared_taxon_candidate,yes:marine-common-two-banded-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,31,Diver,Diver,693,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,32,Epinephelus costae,Epinephelus costae,70,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,33,Epinephelus marginatus,Epinephelus marginatus,18,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,34,Gateropodae,Gateropodae,8,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,35,Mola mola,Mola mola,1,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,36,Mullus surmuletus,Mullus surmuletus,656,no,obsea_only_or_unmatched,yes:marine-striped-red-mullet,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,37,Mullus surmuletus (night),Mullus surmuletus,1,no,obsea_only_or_unmatched,yes:marine-striped-red-mullet,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,38,Muraena helena,Muraena helena,257,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,39,Muraena helena (alev.),Muraena helena,3,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,40,Muraena helena (night),Muraena helena,6,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,41,Myliobatidae,Myliobatidae,106,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; tür sınıfıyla birleştirme.
+OBSEA,42,Myliobatidae (back),Myliobatidae,53,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,43,Oblada melanura,Oblada melanura,111,yes,shared_taxon_candidate,yes:marine-saddled-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,44,Oblada melanura (back),Oblada melanura,1,yes,shared_taxon_candidate,yes:marine-saddled-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,45,Oblada melanura (night),Oblada melanura,47,yes,shared_taxon_candidate,yes:marine-saddled-seabream,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,46,Octopus vulgaris,Octopus vulgaris,108,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,47,Parablennius gattorugine,Parablennius gattorugine,234,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,48,Posidonia oceanica (shot),Posidonia oceanica (shot),14,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,49,Rhizostoma pulmo,Rhizostoma pulmo,23,no,non_fish,no,,Balık türü sınıflandırma/tespit sınıfına alma; ayrı tut veya hariç bırak.
+OBSEA,50,Sarpa salpa,Sarpa salpa,13,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,51,Sarpa salpa (night),Sarpa salpa,5,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,52,Sciaena umbra,Sciaena umbra,188,no,obsea_only_or_unmatched,yes:marine-brown-meagre,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,53,Sciaena umbra (night),Sciaena umbra,13,no,obsea_only_or_unmatched,yes:marine-brown-meagre,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,54,Scorpaena sp,Scorpaena sp,5,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; tür sınıfıyla birleştirme.
+OBSEA,55,Seriola dumerili,Seriola dumerili,506,yes,shared_taxon_candidate,yes:marine-greater-amberjack,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,56,Seriola dumerili (back),Seriola dumerili,72,yes,shared_taxon_candidate,yes:marine-greater-amberjack,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,57,Seriola dumerili (night),Seriola dumerili,24,yes,shared_taxon_candidate,yes:marine-greater-amberjack,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,58,Serranus cabrilla,Serranus cabrilla,606,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,59,Serranus scriba,Serranus scriba,1,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,60,Serranus scriba (night),Serranus scriba,1,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,61,Sparidae,Sparidae,1,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; tür sınıfıyla birleştirme.
+OBSEA,62,Sparus aurata,Sparus aurata,1059,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,63,Sparus aurata (back),Sparus aurata,16,yes,shared_taxon_candidate,no,,"Ortak tür adayı; varyant suffix'i metadata olarak koru, görüntüleri incele ve split'i kaynak/video bazlı yap."
+OBSEA,64,Spondyliosoma cantharus,Spondyliosoma cantharus,10,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,65,Symphodus mediterraneus,Symphodus mediterraneus,163,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,66,Symphodus mediterraneus (f),Symphodus mediterraneus,2,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,67,Symphodus mediterraneus (m),Symphodus mediterraneus,6,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,68,Symphodus melanocercus,Symphodus melanocercus,9,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,69,Symphodus tinca (m),Symphodus tinca,1,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,70,Thalassoma pavo,Thalassoma pavo,1,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,71,Thalassoma pavo (f),Thalassoma pavo,1,no,obsea_only_or_unmatched,no,,OBSEA'da var; DEEPECOMAR ile otomatik birleştirme. Katalog eşleşmesini ayrıca incele.
+OBSEA,72,unknown,unknown,380,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; tür sınıfıyla birleştirme.
+OBSEA,73,unknown sp,unknown sp,133,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; tür sınıfıyla birleştirme.
+DEEPECOMAR,0,Afish poly,Afish poly,3453,no,deepecomar_only_or_unmatched,no,,DEEPECOMAR'da var; OBSEA ile otomatik birleştirme.
+DEEPECOMAR,1,Chromis chromis,Chromis chromis,3871,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,2,Coris julis,Coris julis,511,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,3,Dentex dentex,Dentex dentex,5,yes,shared_taxon_candidate,yes:marine-common-dentex,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,4,Diplodus annularis,Diplodus annularis,654,yes,shared_taxon_candidate,yes:marine-annular-seabream,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,5,Diplodus puntazzo,Diplodus puntazzo,6,yes,shared_taxon_candidate,yes:marine-sharpsnout-seabream,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,6,Diplodus sargus,Diplodus sargus,2773,yes,shared_taxon_candidate,yes:marine-sargo-white-seabream,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,7,Diplodus sp-,Diplodus sp-,932,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; başka bir türle otomatik eşleştirme.
+DEEPECOMAR,8,Diplodus vulgaris,Diplodus vulgaris,1275,yes,shared_taxon_candidate,yes:marine-common-two-banded-seabream,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,9,Epinephelus marginatus,Epinephelus marginatus,2,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,10,Lithognathus mormyrus,Lithognathus mormyrus,352,no,deepecomar_only_or_unmatched,yes:marine-sand-steenbras,,DEEPECOMAR'da var; OBSEA ile otomatik birleştirme.
+DEEPECOMAR,11,Mugilidae prob Chelon,Mugilidae prob Chelon,420,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; başka bir türle otomatik eşleştirme.
+DEEPECOMAR,12,Mullus sp-,Mullus sp-,9,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; başka bir türle otomatik eşleştirme.
+DEEPECOMAR,13,Oblada melanura,Oblada melanura,901,yes,shared_taxon_candidate,yes:marine-saddled-seabream,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,14,Pomatous salator,Pomatous salator,203,no,deepecomar_only_or_unmatched,no,,DEEPECOMAR'da var; OBSEA ile otomatik birleştirme.
+DEEPECOMAR,15,Sarpa salpa,Sarpa salpa,44,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,16,Seriola dumerilii,Seriola dumerilii,1042,yes,shared_taxon_candidate,yes:marine-greater-amberjack,accepted_name_alias_reviewed,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,17,Serranus cabrilla,Serranus cabrilla,17,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,18,Serranus scriba,Serranus scriba,202,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,19,Sparus aurata,Sparus aurata,68,yes,shared_taxon_candidate,no,,OBSEA ile ortak tür adayı; etiketi/metadata'yı incele ve kaynak/video bazlı split uygula.
+DEEPECOMAR,20,Sphyraena sp-,Sphyraena sp-,26,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; başka bir türle otomatik eşleştirme.
+DEEPECOMAR,21,Symphodus sp-,Symphodus sp-,274,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; başka bir türle otomatik eşleştirme.
+DEEPECOMAR,22,labrid unid-,labrid unid-,5,no,generic_or_uncertain,no,,Tür düzeyinde kesin değil; başka bir türle otomatik eşleştirme.
+DEEPECOMAR,23,small,small,670,no,deepecomar_only_or_unmatched,no,,DEEPECOMAR'da var; OBSEA ile otomatik birleştirme.
+DEEPECOMAR,24,taca,taca,794,no,deepecomar_only_or_unmatched,no,,DEEPECOMAR'da var; OBSEA ile otomatik birleştirme.

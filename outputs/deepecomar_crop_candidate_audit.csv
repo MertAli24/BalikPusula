@@ -1,0 +1,51 @@
+class_id,class,split,boxes_min_side_32px,unique_images_min_side_32px,boxes_min_side_48px,unique_images_min_side_48px,boxes_min_side_64px,unique_images_min_side_64px,boxes_min_side_80px,unique_images_min_side_80px,boxes_min_side_100px,unique_images_min_side_100px,boxes_quality_filter,unique_images_quality_filter,quality_filter_definition
+0,Afish poly,train,1145,452,574,298,247,175,107,87,44,41,53,48,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+1,Chromis chromis,train,526,204,194,94,102,59,66,46,42,30,44,31,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+2,Coris julis,train,186,132,95,76,46,45,30,30,13,13,15,15,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+3,Dentex dentex,train,4,3,3,3,1,1,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+4,Diplodus annularis,train,290,132,143,84,59,48,34,34,20,20,23,23,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+5,Diplodus puntazzo,train,4,4,1,1,1,1,1,1,0,0,1,1,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+6,Diplodus sargus,train,2190,325,1863,308,1258,266,711,200,346,147,500,163,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+7,Diplodus sp-,train,609,252,353,188,164,107,65,54,24,21,30,27,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+8,Diplodus vulgaris,train,754,235,426,158,176,99,75,51,36,24,43,31,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+9,Epinephelus marginatus,train,1,1,1,1,1,1,1,1,1,1,1,1,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+10,Lithognathus mormyrus,train,287,67,183,57,72,29,29,15,8,6,24,13,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+11,Mugilidae prob Chelon,train,302,118,255,112,195,96,140,82,86,55,101,65,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+12,Mullus sp-,train,6,6,2,2,2,2,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+13,Oblada melanura,train,409,221,225,145,111,79,46,37,23,19,33,26,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+14,Pomatous salator,train,165,97,165,97,161,95,142,89,116,78,122,83,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+15,Sarpa salpa,train,21,9,14,7,5,4,2,2,2,2,2,2,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+16,Seriola dumerilii,train,840,141,684,140,486,122,333,114,221,89,284,104,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+17,Serranus cabrilla,train,11,11,5,5,3,3,1,1,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+18,Serranus scriba,train,121,94,75,62,43,39,24,22,13,13,15,14,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+19,Sparus aurata,train,46,30,44,29,37,27,31,23,26,21,28,21,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+20,Sphyraena sp-,train,21,7,13,6,6,3,6,3,4,2,5,3,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+21,Symphodus sp-,train,114,71,44,36,20,19,9,9,5,5,5,5,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+22,labrid unid-,train,1,1,1,1,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+23,small,train,0,0,0,0,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+24,taca,train,578,222,578,222,576,222,573,222,569,222,543,222,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+0,Afish poly,valid,275,122,123,70,50,31,26,19,9,5,12,8,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+1,Chromis chromis,valid,196,50,67,22,34,13,23,10,14,7,18,9,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+2,Coris julis,valid,69,43,33,24,18,15,10,8,5,5,8,7,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+3,Dentex dentex,valid,1,1,1,1,1,1,1,1,0,0,1,1,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+4,Diplodus annularis,valid,128,56,53,34,17,12,6,5,3,3,4,4,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+5,Diplodus puntazzo,valid,2,2,1,1,1,1,1,1,0,0,1,1,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+6,Diplodus sargus,valid,466,76,411,71,273,64,168,51,89,37,125,45,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+7,Diplodus sp-,valid,164,69,92,54,44,29,21,18,7,7,10,10,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+8,Diplodus vulgaris,valid,162,61,79,37,34,22,15,14,4,4,5,5,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+9,Epinephelus marginatus,valid,1,1,1,1,1,1,1,1,1,1,1,1,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+10,Lithognathus mormyrus,valid,35,9,22,6,9,5,3,2,1,1,2,2,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+11,Mugilidae prob Chelon,valid,99,37,81,36,56,31,48,29,31,21,35,25,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+12,Mullus sp-,valid,1,1,1,1,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+13,Oblada melanura,valid,119,64,69,42,28,19,23,16,11,10,17,13,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+14,Pomatous salator,valid,36,23,36,23,34,21,29,20,22,17,28,19,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+15,Sarpa salpa,valid,4,1,1,1,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+16,Seriola dumerilii,valid,164,24,142,24,105,22,79,21,63,19,68,20,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+17,Serranus cabrilla,valid,3,3,2,2,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+18,Serranus scriba,valid,39,29,26,19,13,12,9,9,2,2,4,4,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+19,Sparus aurata,valid,22,6,22,6,19,6,13,6,10,4,10,4,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+20,Sphyraena sp-,valid,4,1,2,1,2,1,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+21,Symphodus sp-,valid,35,22,17,12,8,7,4,4,1,1,1,1,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+22,labrid unid-,valid,1,1,0,0,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+23,small,valid,0,0,0,0,0,0,0,0,0,0,0,0,short_side>=80px; area>=12000px2; aspect_ratio<=3.0
+24,taca,valid,212,71,212,71,212,71,211,71,208,71,202,71,short_side>=80px; area>=12000px2; aspect_ratio<=3.0

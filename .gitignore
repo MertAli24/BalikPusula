@@ -16,3 +16,14 @@ outputs/data_split.csv
 outputs/dataset_samples.png
 outputs/deepecomar_annotations_preview.png
 outputs/overlap_visual_check.png
+
+# YOLO training checkpoints and generated outputs
+*.pt
+outputs/yolo_training/
+outputs/yolo_validation/
+runs/
+
+# Local dataset review previews and similarity audit artifacts
+outputs/deepecomar_crop_preview/
+outputs/deepecomar_quality_preview/
+outputs/deepecomar_similarity_audit/
