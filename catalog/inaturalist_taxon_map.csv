@@ -1,0 +1,78 @@
+﻿catalog_id,common_name_tr,catalog_scientific_name,inat_taxon_id,inat_scientific_name,match_basis,collection_status,alias_of_catalog_id,taxonomy_note
+marine-akya-leerfish,Akya (kaynakta bu adla geçiyor),Lichia amia,118709,Lichia amia,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-armoured-searobin,Dikenli öksüz,Peristedion cataphractum,120710,Peristedion cataphractum,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-shore-rockling,Gelincik (deniz),Gaidropsarus mediterraneus,118602,Gaidropsarus mediterraneus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-black-scorpionfish,İskorpit,Scorpaena porcus,118631,Scorpaena porcus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-annular-seabream,İspari / İsparoz,Diplodus annularis,118665,Diplodus annularis,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-horse-mackerel,İstavrit,Trachurus trachurus,118695,Trachurus trachurus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-blotched-picarel,İzmarit,Spicara maena,118711,Spicara maena,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-bogue,Kupes / Kupez,Boops boops,118664,Boops boops,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-white-grouper,Lahoz / Lagos,Epinephelus aeneus,68118,Epinephelus aeneus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-cuckoo-wrasse,Ördek lapin,Labrus mixtus,103913,Labrus mixtus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-saddled-seabream,Melanur,Oblada melanura,118662,Oblada melanurus,verified_name_variant,collect,,iNaturalist kabul edilen bilimsel ad.
+marine-common-pandora,Mercan (kırma mercan),Pagellus erythrinus,118659,Pagellus erythrinus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-blue-whiting,Mezgit (mavi mezgit),Merlangius merlangus euxinus,430553,Merlangius merlangus,accepted_parent_species,collect_species_level_only,,Euxinus alt türü için ayrı fotoğraf etiketi oluşturma.
+marine-atlantic-bluefin-tuna,Orkinos (mavi yüzgeçli),Thunnus thynnus,114126,Thunnus thynnus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-european-plaice,Pisi,Pleuronectes platessa,47523,Pleuronectes platessa,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-greater-weever,Trakonya,Trachinus draco,118652,Trachinus draco,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-common-carp,Sazan (pullu / aynalı formlar),Cyprinus carpio,53911,Cyprinus carpio,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-barbel,Bıyıklı balık,Barbus barbus,95147,Barbus barbus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-mountain-trout,Dağ alabalığı,Salmo trutta macrostigma,,,unresolved,review_hold,,Salmo macrostigma eşleşmesi otomatik kabul edilmeyecek.
+freshwater-pike,Turna,Esox lucius,55387,Esox lucius,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-wels-catfish,Yayın balığı,Silurus glanis,112581,Silurus glanis,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-european-eel,Yılan balığı,Anguilla anguilla,94105,Anguilla anguilla,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-tench,Kadife balığı,Tinca tinca,114177,Tinca tinca,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-european-perch,Tatlısu levreği,Perca fluviatilis,109062,Perca fluviatilis,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-pikeperch,Sudak / Alman levreği,Stizostedion lucioperca,48156,Sander lucioperca,synonym,alias_skip,freshwater-pikeperch-updated-name,Aynı türün mükerrer katalog kaydı.
+freshwater-pearl-mullet,İnci kefali,Alburnus tarichi,93629,Alburnus tarichi,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-red-mullet-mullus-barbatus,Barbun,Mullus barbatus,118618,Mullus barbatus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-striped-red-mullet,Tekir,Mullus surmuletus,118619,Mullus surmuletus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-common-sole,Dil balığı,Solea solea,55396,Solea solea,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-senegal-sole,Senegal dil balığı,Solea senegalensis,120669,Solea senegalensis,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-brown-meagre,Eşkina / Mavruşgil,Sciaena umbra,118683,Sciaena umbra,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-meagre,Granyöz / Sarıağız,Argyrosomus regius,118679,Argyrosomus regius,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-turbot,Kalkan,Psetta maxima,416585,Scophthalmus maximus,accepted_name_variant,collect,,Psetta maxima eski adını koru.
+marine-blue-spotted-seabream,Mavi benekli mercan,Pagrus caeruleostictus,120611,Pagrus caeruleostictus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-red-porgy,Fangri / Kırma mercan,Pagrus pagrus,108196,Pagrus pagrus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-redbanded-seabream,Kırmızı bantlı mercan,Pagrus auriga,120610,Pagrus auriga,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-flathead-grey-mullet,Has kefal,Mugil cephalus,106222,Mugil cephalus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-sand-steenbras,Mırmır,Lithognathus mormyrus,118660,Lithognathus mormyrus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-shi-drum,Minekop / Kötek,Umbrina cirrosa,118680,Umbrina cirrosa,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-european-flounder,Pisi balığı,Platichthys flesus,109631,Platichthys flesus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-sargo-white-seabream,Sargoz,Diplodus sargus,118669,Diplodus sargus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-greater-amberjack,Sarıkuyruk / Akya (yerel ad kullanımı değişebilir),Seriola dumerili,51549,Seriola dumerili,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-common-dentex,Sinagrit,Dentex dentex,118654,Dentex dentex,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-sharpsnout-seabream,Sivriburun karagöz,Diplodus puntazzo,53696,Diplodus puntazzo,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-pink-dentex,Trança,Dentex gibbosus,120680,Dentex gibbosus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-common-seabass,Levrek,Dicentrarchus labrax,99269,Dicentrarchus labrax,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-bluefish,Lüfer,Pomatomus saltatrix,50984,Pomatomus saltatrix,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-bonito,Palamut,Sarda sarda,56940,Sarda sarda,verified_exact_taxon,collect,,İlk arama sonucundaki Clupeiformes yanlıştı.
+marine-european-anchovy,Hamsi,Engraulis encrasicolus,51910,Engraulis encrasicolus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-european-sardine,Sardalya,Sardina pilchardus,118600,Sardina pilchardus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-atlantic-mackerel,Uskumru,Scomber scombrus,118678,Scomber scombrus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-chub-mackerel,Kolyoz,Scomber colias,69841,Scomber colias,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-swordfish,Kılıç balığı,Xiphias gladius,115167,Xiphias gladius,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-lucerna-gurnard,Kırlangıç,Chelidonichthys lucerna,118628,Chelidonichthys lucerna,verified_exact_name,collect,,iNaturalist exact active species-name match.
+marine-common-two-banded-seabream,Karagöz,Diplodus vulgaris,118667,Diplodus vulgaris,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-rainbow-trout,Gökkuşağı alabalığı,Oncorhynchus mykiss,47516,Oncorhynchus mykiss,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-brown-trout,Kahverengi alabalık,Salmo trutta,47518,Salmo trutta,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-black-sea-trout,Karadeniz alası,Salmo trutta labrax,111942,Salmo labrax,verified_synonym,collect,,Salmo trutta labrax eşanlamlısı.
+freshwater-abalik-trout,Abant alabalığı,Salmo abanticus,430027,Salmo abanticus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-shah,Şah / Çoruh kaskalığı,Capoeta umbla,445748,Capoeta umbla,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-berat,Berat,Capoeta trutta,1416323,Paracapoeta trutta,accepted_reclassification,collect,,Güncel cins adı.
+freshwater-gibel-carp,Gibel sazanı,Carassius gibelio,424997,Carassius gibelio,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-himri,Himri,Carasobarbus luteus,425951,Carasobarbus luteus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-kupeli,Küpeli,Luciobarbus mystaceus,613216,Luciobarbus mystaceus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-musul-minnow,Musul incibalığı,Alburnus mossulensis,,,inat_not_found,gbif_research,,Alburnus sellal ile eşleştirilmemeli.
+freshwater-redfin,Kızılkanat,Acanthobrama marmid,445585,Acanthobrama marmid,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-leopard-barbel,Benekli bıyıklıbalık,Barbus lacerta,445685,Barbus lacerta,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-tauric-barbel,Bıyıklı balık (Barbus tauricus),Barbus tauricus,95361,Barbus tauricus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-chalcoides-bleak,Tatlısu kolyoz balığı,Alburnus chalcoides,93614,Alburnus chalcoides,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-spined-loach,Taş yiyen balık,Cobitis taenia,98114,Cobitis taenia,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-alburnoides,Noktalı inci balığı,Alburnoides bipunctatus,93603,Alburnoides bipunctatus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-vimba,Eğrez,Vimba vimba,114979,Vimba vimba,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-pikeperch-updated-name,Sudak,Sander lucioperca,48156,Sander lucioperca,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-mosquitofish,Sivrisinek balığı,Gambusia holbrooki,101204,Gambusia holbrooki,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-russian-sturgeon,Rus mersin balığı,Acipenser gueldenstaedtii,93182,Acipenser gueldenstaedtii,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-stellate-sturgeon,Yıldızlı mersin balığı,Acipenser stellatus,93192,Acipenser stellatus,verified_exact_name,collect,,iNaturalist exact active species-name match.
+freshwater-beluga-sturgeon,Mersin morinası,Huso huso,1718072,Acipenser huso,inat_taxonomy_variant,collect,,Katalogdaki Huso huso adı korunacak.
